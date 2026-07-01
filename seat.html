@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Seats</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  
+    <div class="booking-container">
+
+    
+    <div class="movie-info">
+      <img id="movie-poster" src="" alt="Movie Poster">
+      <div>
+        <h2 id="movie-name"></h2>
+        <p id="movie-price"></p>
+      </div>
+    </div>
+
+ 
+    <div class="screen">SCREEN THIS WAY</div>
+
+   
+    <div id="seat-container"></div>
+
+    <div id="movie-details"></div>
+
+    
+    <div class="legend">
+      <span>⬜ Available</span>
+      <span>🟢 Selected</span>
+      <span>🔴 Booked</span>
+    </div>
+
+   <video autoplay muted loop id="bg-trailer">
+          <source id="trailer-source" type="video/mp4">
+   </video>
+
+    
+    <div class="summary">
+      <h3>Total: ₹<span id="total">0</span></h3>
+      <button id="continue-btn">Continue</button>
+    </div>
+
+</div>
+<script src="seat.js"></script>
+
+</body>
+</html>

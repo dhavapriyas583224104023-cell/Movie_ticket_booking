@@ -1,0 +1,103 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Summary</title>
+</head>
+<body>
+
+  <h1>🎉 Booking Successful!</h1>
+
+  <h2 id="movie"></h2>
+  <h3>Total Paid: ₹<span id="amount"></span></h3>
+
+  <button onclick="goHome()">Back to Home</button>
+
+  <script>
+    const movie = localStorage.getItem("movieName");
+    const amount = localStorage.getItem("totalAmount");
+
+    document.getElementById("movie").innerText =
+      "Movie: " + movie;
+
+    document.getElementById("amount").innerText =
+      amount;
+
+    function goHome() {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Summary</title>
+  <link rel="stylesheet" href="summary.css">
+</head>
+<body>
+
+  <div class="summary-container">
+
+  <h1 class="success-title">🎉 Booking Confirmed</h1>
+
+  <div class="summary-card">
+
+    <div class="row">
+      <span>🎬 Movie</span>
+      <p id="movie"></p>
+    </div>
+
+    <div class="row">
+      <span>🎟️ Seats</span>
+      <p id="seats"></p>
+    </div>
+
+    <div class="row">
+      <span>💰 Total Paid</span>
+      <p>₹<span id="amount"></span></p>
+    </div>
+
+  </div>
+
+  <button onclick="goHome()">Back to Home</button>
+
+</div>
+
+  <!-- <h1>🎉 Booking Successful!</h1>
+
+  <h2 id="movie"></h2>
+
+  <h3>Seats Booked:</h3>
+  <p id="seats"></p>
+
+  <h3>Total Paid: ₹<span id="amount"></span></h3>
+
+  <button onclick="goHome()">Back to Home</button> -->
+
+  <script>
+
+    const movie = localStorage.getItem("movieName");
+    const amount = localStorage.getItem("totalAmount");
+    const seats = JSON.parse(localStorage.getItem("selectedSeats"));
+
+    document.getElementById("movie").innerText =
+      "Movie: " + movie;
+
+    document.getElementById("amount").innerText =
+      amount;
+
+    document.getElementById("seats").innerText =
+      seats.join(", ");
+
+    function goHome() {
+      localStorage.clear(); // optional
+      window.location.href = "index.html";
+    }
+
+  </script>
+
+</body>
+</html>
